@@ -1,6 +1,8 @@
 # Cetalabs — the suite
 
-**For:** Shafira Noh · **Compiled:** 6 December 2026 · **Status:** 2 of 10 artefacts complete. Nothing beyond them has been built — deliberately.
+**For:** Shafira Noh · **Compiled:** 6 December 2026 · **Status:** 4 of 10 artefacts complete — audit, ecosystem map, scored portfolio, selection. Nothing beyond them has been built — deliberately.
+
+**Cetavals** — the no-code, prompt-driven AI evals platform, and the spine of everything here. The platform is the wedge. The services are the revenue.
 
 Aphelia's question was "who do we sell to". Yours is different: **which problem is yours.** The one where your existing assets, your one-person-plus-partners model, and a 2027 "AI safety economic technical governance" position all line up. So this suite is a funnel — inventory, then selection, then design, then buyers — and it stops at each stage for a decision.
 
@@ -10,8 +12,8 @@ Aphelia's question was "who do we sell to". Yours is different: **which problem 
 |---|---|---|---|
 | **1** | **Leverage audit** | What do you provably own? Where are you structurally unable to compete? | ✅ `01-leverage-audit.md` |
 | **2** | **Ecosystem map** | Which of the nine surfaces is actually the company? | ✅ `02-ecosystem-map.md` |
-| 3 | Problem portfolio | 8–10 candidate problems, scored on ten one-person criteria | next |
-| 4 | Pareto selection | Which one or two survive, and what gets killed | |
+| **3** | **Problem portfolio** | Ten candidate problems, scored on ten one-person criteria | ✅ `03-problem-portfolio.md` |
+| **4** | **Pareto selection** | Which two survive, and what gets killed | ✅ `04-pareto-selection.md` |
 | 5 | Service architecture | What exactly you sell, at what fee, delivered how | |
 | 6 | Partner map | Who fills the seats you cannot fill alone | |
 | 7 | Buyer map | Who has budget, a deadline, and a decision they cannot make without you | |
