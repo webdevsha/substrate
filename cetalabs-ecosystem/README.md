@@ -1,6 +1,6 @@
 # Cetalabs — the suite
 
-**For:** Shafira Noh · **Compiled:** 6 December 2026 · **Status:** 7 of 10 artefacts complete — audit, ecosystem map, scored portfolio, selection, buyer market and signals, and a four-market comparison with the Irori routes scored. Artefact 7 was pulled forward because the data was asked for directly. Nothing beyond them has been built — deliberately.
+**For:** Shafira Noh · **Compiled:** 6 December 2026 · **Status:** 8 of 10 artefacts complete — audit, ecosystem map, scored portfolio, selection, buyer market and signals, and a four-market comparison with the Irori routes scored. Artefact 7 was pulled forward because the data was asked for directly. Nothing beyond them has been built — deliberately.
 
 **Cetavals** — the no-code, prompt-driven AI evals platform, and the spine of everything here. The platform is the wedge. The services are the revenue.
 
@@ -19,7 +19,7 @@ Aphelia's question was "who do we sell to". Yours is different: **which problem 
 | — | Partner map | Who fills the seats you cannot fill alone | next |
 | **7** | **Buyer map** | Who has budget, a deadline, and a decision they cannot make without you | ✅ `05-buyer-market-and-signals.md` + `ledgers/buyer-leads.csv` (delivered early) |
 | **8** | **Field and prospects** | AI safety economic governance: roles, pay, funders, institutional map, proposed shape | ✅ `07-ai-safety-economic-governance.md` |
-| 9 | 12-month plan | Quarter by quarter, with gates and kill criteria | |
+| **9** | **Company-of-one brief** | The shape, built from the operator's own six answers, plus a 60-day cash plan | ✅ `08-company-of-one-brief.md` |
 | 10 | Risk and ethics perimeter | Conflicts, fellowship obligations, commercial use of public-good work, disclosure policy | |
 
 ## Why this is not the Aphelia suite with the name changed
