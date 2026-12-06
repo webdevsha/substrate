@@ -1,44 +1,75 @@
 # 02 — Ecosystem map
 
-**Artefact 2 of 9** · 6 December 2026 · *Provisional — recommendations here are structural, not yet scored*
+**Artefact 2 of 10** · 6 December 2026
+**Rev 2** — corrected for the Cubic structure and for Cetavals.
 
-The folder is called **Cetalabs ecosystem** because that is the honest name for it. There are nine surfaces, and at least two of them are different businesses. This map exists to force the question the name implies: **which of these is the company?**
-
-| # | Surface | What it is | Audience | Who would pay | State | Provisional call |
-|---|---|---|---|---|---|---|
-| E1 | **Cetalabs** | Sovereign-AI thesis: embedded evaluation, no-code governance, vendor independence | Ministries, regulators, banks | Procurement, IT risk, compliance | Live site, strong thesis | **The parent brand.** Everything else hangs off it or leaves |
-| E2 | **BankBench-MY** | Multilingual (EN/BM/Manglish) safety eval for banking agents; 22 scenarios, Inspect AI | Banks, BNM, researchers | Bank risk and compliance | Working, open, **owned by Sinar** | **Flagship proof, then first paid product line** — contingent on the Sinar arrangement |
-| E3 | **Substrate** | Claim registry with provenance and grades; uncertainty engine ranking what to resolve next | Analysts, procurement teams | Unclear — no buyer yet | Built, tested, unfinished | **Internal method and IP.** Sell the report it produces, not the tool |
-| E4 | **Irori** | KSSM Malay learning platform: worksheets, rumi→jawi, karangan audit, Peta Belajar | Parents and students | Parents, exam season | **Live and deployed** | **Decide explicitly: fund engine, or park.** Not background (§6.5 of Artefact 1) |
-| E5 | **Kinder** | Pedagogy venture, referenced in profiles | Unknown | Unknown | **No public trace found** | **Clarify or retire.** An unexplained brand is a tax on the other eight |
-| E6 | **Verdas AI** | Startup where you are listed as "Operationalist-Researcher" | Unknown | Unknown | Appears active | **Clarify the relationship.** Client, employer, or equity? It changes your conflict perimeter |
-| E7 | **Alamak Labs** | Multi-agent red-teaming at the seam | Institutions deploying agent swarms | Engineering, risk | Named on cetalabs.com, no separate surface | **Fold into Cetalabs** as a service line, not a brand |
-| E8 | **compute-grid.live** | Johor compute-grid monitor and sovereign AI spend tracker | Media, policy, public | **No visible payer** | Dashboard live | **Credibility and distribution, not revenue.** Keep it free and use it as proof |
-| E9 | **Personal brand** | shafiranoh.com, blog, TikTok (@shafiranoh, ~2.8k followers), bio.link, arXiv, talks | Global AI safety community, students, Malaysian public | None directly | Live, credible, consistent | **The credential layer.** Keep it — but point it at E1 |
-
-## Three things the map forces
-
-**1. Two of these are companies, and they sell to different rooms.** E1–E3 and E7 sell risk evidence to institutions in English. E4 sells help to parents in Malay. Both can be true. But only one of them can be *the* thing you are known for in 2027, and the other has to be explicitly funded or explicitly parked — never accidentally carried.
-
-**2. The strongest asset is under someone else's name.** BankBench is the most credible, most differentiated, most publicly verifiable thing in the portfolio, and it belongs to Sinar Project. Until that is resolved in writing, your best product line has a landlord.
-
-**3. Three surfaces have no visible payer.** Substrate, compute-grid.live and the personal brand are all excellent and none of them has a buyer. That is fine — but they must be budgeted as *marketing*, not counted as *business*. A company of one that mistakes its credibility assets for revenue assets runs out of money while looking successful.
-
-## What "one company" would look like
+The folder is called **Cetalabs ecosystem** because that is the honest name for it. But the structure underneath is simpler than Rev 1 implied: **two existing companies, two front doors, one operator.**
 
 ```
-Cetalabs  (the only public institutional brand)
-├── BankBench          ← flagship evidence product (with Sinar agreement)
-├── Evaluation studies ← the paid service line; the actual revenue
-├── Alamak Labs        ← seam red-teaming, sold as a module
-├── Substrate          ← the method behind the reports (internal)
-└── compute-grid.live  ← free credibility, feeds leads
-
-Irori  (separate, Malay, consumer — funded or parked, never blurred)
+CUBIC TECH SERVICES                      CUBIC ACADEMIA LEARNING CENTER
+(delivery: websites + training)          (education)
+        │                                        │
+        ▼                                        ▼
+   CETALABS  ── B2G upstream ──          IRORI  ── B2C downstream ──
+   formal, research-shaped,               scalable, enjoyable,
+   institutional                          consumer
+        │                                        │
+   ├── Cetavals  ← THE ASSET            ├── KSSM worksheets (5 subjects)
+   ├── BankBench ← prototype            ├── rumi → jawi
+   ├── Training  ← entry rung           ├── karangan audit (handwriting OCR)
+   ├── Research  ← citation engine      └── Peta Belajar
+   ├── Substrate ← method (internal)
+   └── compute-grid.live ← free proof
 ```
 
-Everything in that diagram has a job. Nothing in it is a second logo competing for the same ten seconds of a buyer's attention.
+## The map
 
-## What this does not yet answer
+| # | Surface | What it is | Buyer | State | Call |
+|---|---|---|---|---|---|
+| E1 | **Cubic Tech Services** | Existing company; delivery pipeline of website work and training | SMEs, agencies | Trading | **The legal body for the B2G side** — pending the decision in §4.4 of Artefact 1 |
+| E2 | **Cubic Academia Learning Center** | Existing education company; Irori's home | Learners, parents, schools | Trading | **The legal body for the B2C side.** Tell this story — it makes Irori an institution, not a side project |
+| E3 | **Cetalabs** | B2G front door; formal research look | Ministries, regulators, banks | Live site, strong thesis | **Keep as the B2G brand** |
+| E4 | **Cetavals** | The evaluation asset you own. BankBench is an instance of it | Banks, vendors, regulators | **Your strongest asset; currently invisible** | **Name it, define it, and make it the spine.** This is the single highest-value action in the map |
+| E5 | **BankBench-MY** | 22-scenario multilingual banking eval, Inspect AI | Banks, BNM, researchers | Working prototype under Sinar grant; commercial OK after this version | **Flagship proof + first eval case study.** Not the asset |
+| E6 | **Training** | AI safety ops, meta-AI skills, executive briefings; 300+ teachers precedent | Institutions, agencies, corporates | Repeatable, proven | **The entry rung.** Must be productised or it eats everything (§5.2 of Artefact 1) |
+| E7 | **Research** | SPAR Indonesia economic shock; compute governance paper; PauseAI collaboration | Funders, ministries, journals | Live | **The citation engine.** This is what makes you citable by name |
+| E8 | **Substrate** | Claims with provenance and grades; uncertainty engine ranking what to resolve next | Analysts | Built, unfinished | **Internal method.** Sell the report, not the tool |
+| E9 | **compute-grid.live** | Johor compute-grid monitor and sovereign AI spend tracker | Media, policy, public | Live | **Free credibility.** Budget it as marketing |
+| E10 | **Irori** | KSSM Malay learning platform with karangan audit | Parents | Live, no revenue switched on | **The only scalable surface.** Own P&L, own scoreboard |
+| E11 | **Personal brand** | shafiranoh.com, blog, TikTok (~2.8k), arXiv, talks | Global AI safety community, students | Live | **Credential layer.** Point it at both front doors, deliberately |
+| E12 | **Verdas AI, Kinder** | No visitable public surface found | Unknown | Unknown | **Clarify or retire** |
 
-Which one you actually lead with, and which you kill. That is Artefact 3, and it needs two facts I do not have: **whether Cetalabs has ever invoiced anyone**, and **how many hours a week you actually have**. Answer those two and the ranking writes itself.
+## What the map now says
+
+**1. The structure was never sprawl — it was an unlabelled portfolio.** Rev 1 counted nine brands and called it a problem. With Cubic Tech Services and Cubic Academia Learning Center visible, there are two companies and two front doors, which is a normal shape for an operator who has been trading for years. The problem is not quantity. It is that **nobody outside can tell which door they are knocking on**, because Cetalabs never says "a Cubic company" and Irori never says "by Cubic Academia".
+
+**2. The best asset is invisible, and it is not the one with a GitHub repo.** BankBench is the most *legible* thing you own. Cetavals is the most *valuable* thing you own. The gap between legible and valuable is where the next six months of positioning should go.
+
+**3. B2G and B2C share one resource, and it is not customers.** They share your attention. Every other claimed synergy — cross-selling, brand halo, shared audience — is weaker than it looks, because a ministry risk officer and a parent buying essay feedback are different people in different languages with different purchase motions.
+
+**4. The two rungs that compound are both slow; the one that is fast does not compound.** Training sells fastest and deposits nothing. Research and evals deposit everything and take months. That asymmetry is the whole planning problem, and it is why training has to be bounded rather than maximised.
+
+## What "one operator, two scoreboards" looks like
+
+The discipline that makes both work is not balance. It is **separate books and separate hours**:
+
+| | Cetalabs (upstream) | Irori (downstream) |
+|---|---|---|
+| Buyer | Ministry, regulator, bank, vendor | Parent |
+| Language | English | Malay |
+| Motion | Proposal → procurement → engagement | Content → trial → subscription |
+| Measured on | Fee revenue, citations, repeat engagements | Paying users, retention, CAC |
+| Clock | 3–9 month cycles | Exam-season peaks |
+| Failure mode | Becomes a research habit with no invoices | Becomes a beautiful product with no users |
+
+Neither is allowed to borrow the other's hours without an explicit, dated decision. That single rule is worth more than any strategy in this folder.
+
+## Still unresolved
+
+Three items block a clean map, all of them decisions rather than research:
+
+1. **What Cetavals actually is** — product, method, or codebase (Artefact 1, §7.1).
+2. **Which entity contracts** for Cetalabs work.
+3. **Where the SPAR engagement sits** — client, ownership, and whether the method can be cited commercially.
+
+Answer those and Artefact 3 — the scored problem portfolio — becomes arithmetic rather than argument.
