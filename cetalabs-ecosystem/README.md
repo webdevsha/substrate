@@ -1,6 +1,6 @@
 # Cetalabs — the suite
 
-**For:** Shafira Noh · **Compiled:** 6 December 2026 · **Status:** 4 of 10 artefacts complete — audit, ecosystem map, scored portfolio, selection. Nothing beyond them has been built — deliberately.
+**For:** Shafira Noh · **Compiled:** 6 December 2026 · **Status:** 5 of 10 artefacts complete — audit, ecosystem map, scored portfolio, selection, buyer market and signals. Artefact 7 was pulled forward because the data was asked for directly. Nothing beyond them has been built — deliberately.
 
 **Cetavals** — the no-code, prompt-driven AI evals platform, and the spine of everything here. The platform is the wedge. The services are the revenue.
 
@@ -14,9 +14,9 @@ Aphelia's question was "who do we sell to". Yours is different: **which problem 
 | **2** | **Ecosystem map** | Which of the nine surfaces is actually the company? | ✅ `02-ecosystem-map.md` |
 | **3** | **Problem portfolio** | Ten candidate problems, scored on ten one-person criteria | ✅ `03-problem-portfolio.md` |
 | **4** | **Pareto selection** | Which two survive, and what gets killed | ✅ `04-pareto-selection.md` |
-| 5 | Service architecture | What exactly you sell, at what fee, delivered how | |
+| 5 | Service architecture | What exactly you sell, at what fee, delivered how | next |
 | 6 | Partner map | Who fills the seats you cannot fill alone | |
-| 7 | Buyer map | Who has budget, a deadline, and a decision they cannot make without you | |
+| **7** | **Buyer map** | Who has budget, a deadline, and a decision they cannot make without you | ✅ `05-buyer-market-and-signals.md` + `ledgers/buyer-leads.csv` (delivered early) |
 | 8 | Positioning and proof | "AI safety economic technical governance", sharpened for 2027 | |
 | 9 | 12-month plan | Quarter by quarter, with gates and kill criteria | |
 | 10 | Risk and ethics perimeter | Conflicts, fellowship obligations, commercial use of public-good work, disclosure policy | |
