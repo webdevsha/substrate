@@ -1,6 +1,6 @@
 # Cetalabs — the suite
 
-**For:** Shafira Noh · **Compiled:** 6 December 2026 · **Status:** 8 of 10 artefacts complete — audit, ecosystem map, scored portfolio, selection, buyer market and signals, and a four-market comparison with the Irori routes scored. Artefact 7 was pulled forward because the data was asked for directly. Nothing beyond them has been built — deliberately.
+**For:** Shafira Noh · **Compiled:** 6 December 2026 · **Status:** 9 of 10 artefacts complete — audit, ecosystem map, scored portfolio, selection, buyer market and signals, and a four-market comparison with the Irori routes scored. Artefact 7 was pulled forward because the data was asked for directly. Nothing beyond them has been built — deliberately.
 
 **Cetavals** — the no-code, prompt-driven AI evals platform, and the spine of everything here. The platform is the wedge. The services are the revenue.
 
