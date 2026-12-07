@@ -1,6 +1,6 @@
 # Cetalabs — the suite
 
-**For:** Shafira Noh · **Compiled:** 6 December 2026 · **Status:** 10 of 10 artefacts complete — audit, ecosystem map, scored portfolio, selection, buyer market and signals, and a four-market comparison with the Irori routes scored. Artefact 7 was pulled forward because the data was asked for directly. Nothing beyond them has been built — deliberately.
+**For:** Shafira Noh · **Compiled:** 6 December 2026 · **Status:** 12 artefacts complete — audit, ecosystem map, scored portfolio, selection, buyer market and signals, and a four-market comparison with the Irori routes scored. Artefact 7 was pulled forward because the data was asked for directly. Nothing beyond them has been built — deliberately.
 
 **Cetavals** — the no-code, prompt-driven AI evals platform, and the spine of everything here. The platform is the wedge. The services are the revenue.
 
@@ -42,3 +42,5 @@ Answer those and Artefact 3 writes itself.
 Open sources only. No LinkedIn access, no logins, no scrapers, no brokers. Nothing here is legal, tax or procurement advice. Where a claim about you is self-reported rather than publicly verifiable, it is marked as such — because buyers will run the same split, and because unsourced numbers are what lets a buyer cut your fee.
 
 | **+** | **The product spec** | Substrate Console + Registry: what to build, what not to build, part-time build plan | ✅ `10-the-product.md` |
+| **+** | **Build brief** | Extension spec on the dormant code: audit, frozen decisions, 26 sessions at 2 h/week, deposit rule | ✅ `11-product-brief.md` |
+| **+** | **Data, engine, harness** | Resolutions dataset, correlated MC + EVPI, learned widths, Inspect calibration harness | ✅ `12-data-engine-harness.md` |
