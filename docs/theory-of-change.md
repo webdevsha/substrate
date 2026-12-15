@@ -194,3 +194,17 @@ She asked: *"will companies still hire as many people?"*
 - The 3.12m self-employed figure is DOSM via secondary reporting, not a DOSM page I read directly.
 - BLS tenure rose, which cuts against the "nonlinear careers" story — it is in the table anyway.
 - "Malaysia supports one solo consultant, not a firm" (Route D assumption A1) is a ceiling, not a prophecy.
+
+---
+
+## 9 · How to read the canvases
+
+The four diagrams (`toc/toc-route-A..D.png`, packed as `toc/toc-routes-pack.pdf`) follow the Effective Thesis canvas exactly: Outputs on the left, three outcome tracks with blue banners, three chained boxes per track, a collector line on the right, and a **two-step goal**.
+
+- **Yellow boxes are leverage** — the output and first outcome we directly control. Everything else is somebody else's decision.
+- **Arrow numbers are reading order, not priority.** Each carries a confidence tag: **Low** (an assumption in disguise), **Medium** (plausible, partly evidenced), **High** (evidence or direct experience). Tag assignments sit in the render script (`toc/render_toc.py`) and can be argued with there.
+- **The `★ MOST FRAGILE` line in the assumptions strip** is the assumption the route hangs on; the evidence line is the shortest defensible support; the red line is the kill criterion.
+- **The box in the bottom-right corner** is the template's own question: whose decision are you trying to change, and are you talking to them yet?
+
+Two of my confidence tags are deliberately Low on every route: the last link (near goal → ultimate goal is 5–10 years out) and the community track's third box. If they ever read High, be suspicious.
+

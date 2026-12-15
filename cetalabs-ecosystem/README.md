@@ -1,6 +1,6 @@
 # Cetalabs — the suite
 
-**For:** Shafira Noh · **Compiled:** 6 December 2026 · **Status:** 13 artefacts complete — audit, ecosystem map, scored portfolio, selection, buyer market and signals, and a four-market comparison with the Irori routes scored. Artefact 7 was pulled forward because the data was asked for directly. Nothing beyond them has been built — deliberately.
+**For:** Shafira Noh · **Compiled:** 6 December 2026 · **Status:** 15 artefacts complete — audit, ecosystem map, scored portfolio, selection, buyer market and signals, and a four-market comparison with the Irori routes scored. Artefact 7 was pulled forward because the data was asked for directly. Nothing beyond them has been built — deliberately.
 
 **Cetavals** — the no-code, prompt-driven AI evals platform, and the spine of everything here. The platform is the wedge. The services are the revenue.
 
@@ -44,3 +44,6 @@ Open sources only. No LinkedIn access, no logins, no scrapers, no brokers. Nothi
 | **+** | **The product spec** | Substrate Console + Registry: what to build, what not to build, part-time build plan | ✅ `10-the-product.md` |
 | **+** | **Build brief** | Extension spec on the dormant code: audit, frozen decisions, 26 sessions at 2 h/week, deposit rule | ✅ `11-product-brief.md` |
 | **+** | **Data, engine, harness** | Resolutions dataset, correlated MC + EVPI, learned widths, Inspect calibration harness | ✅ `12-data-engine-harness.md` |
+| **+** | **Business model canvas** | The economics, the beachhead TAM and the 60-day arithmetic | ✅ `13-business-model-canvas.md` |
+| **+** | **Theory of Change** | Four routes on the Effective Thesis canvas, scored, one recommendation | ✅ `14-theory-of-change.md` + `toc/` |
+| **+** | **The open engine** | What to build so Substrate is read free and run for pay (Bloomberg/Tridge shape) | ✅ `15-the-open-engine.md` + `toc/open-engine.png` |
